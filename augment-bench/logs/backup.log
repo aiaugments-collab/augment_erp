@@ -1,0 +1,84 @@
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250908_180001-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-08 18:00:03.503203
+Config  : ./augment.local/private/backups/20250908_180001-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250908_180001-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250909_120002-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-09 12:00:03.936508
+Config  : ./augment.local/private/backups/20250909_120002-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250909_120002-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250910_000001-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-10 00:00:02.963397
+Config  : ./augment.local/private/backups/20250910_000001-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250910_000001-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250911_120003-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-11 12:00:04.733935
+Config  : ./augment.local/private/backups/20250911_120003-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250911_120003-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250911_180002-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-11 18:00:03.709456
+Config  : ./augment.local/private/backups/20250911_180002-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250911_180002-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250912_120100-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-12 12:01:01.472576
+Config  : ./augment.local/private/backups/20250912_120100-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250912_120100-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250912_180002-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-12 18:00:04.392813
+Config  : ./augment.local/private/backups/20250912_180002-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250912_180002-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250913_120002-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-13 12:00:03.610827
+Config  : ./augment.local/private/backups/20250913_120002-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250913_120002-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250914_120001-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-14 12:00:02.907435
+Config  : ./augment.local/private/backups/20250914_120001-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250914_120001-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250915_180002-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-15 18:00:04.133551
+Config  : ./augment.local/private/backups/20250915_180002-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250915_180002-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250917_060001-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-17 06:00:03.010550
+Config  : ./augment.local/private/backups/20250917_060001-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250917_060001-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250917_120002-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-17 12:00:04.181514
+Config  : ./augment.local/private/backups/20250917_120002-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250917_120002-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250918_180002-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-18 18:00:03.971614
+Config  : ./augment.local/private/backups/20250918_180002-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250918_180002-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_938cf0ed5e9ba349 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _938cf0ed5e9ba349 | /usr/bin/gzip >> ./augment.local/private/backups/20250919_120002-augment_local-database.sql.gz
+
+Backup Summary for augment.local at 2025-09-19 12:00:03.872402
+Config  : ./augment.local/private/backups/20250919_120002-augment_local-site_config_backup.json 158.0B
+Database: ./augment.local/private/backups/20250919_120002-augment_local-database.sql.gz         960.0KiB
+Backup for Site augment.local has been successfully completed

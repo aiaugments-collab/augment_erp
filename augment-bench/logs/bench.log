@@ -1,0 +1,75 @@
+2025-09-07 20:38:21,639 DEBUG cd augment-bench && python3 -m venv env
+2025-09-07 20:38:23,715 DEBUG cd augment-bench && /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-09-07 20:38:25,521 DEBUG cd augment-bench && /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench/env/bin/python -m pip install --quiet wheel
+2025-09-07 20:38:29,454 LOG Getting frappe
+2025-09-07 20:38:29,454 DEBUG cd augment-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2025-09-07 20:38:54,050 LOG Installing frappe
+2025-09-07 20:38:54,051 DEBUG cd /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench && /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench/env/bin/python -m pip install --quiet --upgrade -e /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench/apps/frappe 
+2025-09-07 20:39:48,015 DEBUG cd /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench/apps/frappe && yarn install --check-files
+2025-09-07 20:39:51,526 DEBUG cd augment-bench && bench build
+2025-09-07 20:39:51,630 INFO /home/mr-right/.local/bin/bench build
+2025-09-07 20:40:06,447 LOG setting up backups
+2025-09-07 20:40:06,458 LOG backups were set up
+2025-09-07 20:40:06,458 INFO Bench augment-bench initialized
+2025-09-07 20:40:11,991 INFO /home/mr-right/.local/bin/bench new-site augment.local --admin-password admin
+2025-09-07 20:43:18,849 INFO /home/mr-right/.local/bin/bench new-site augment.local --admin-password admin --mariadb-root-password admin123
+2025-09-07 20:43:22,708 INFO /home/mr-right/.local/bin/bench --site augment.local set-admin-password admin
+2025-09-07 20:48:03,760 INFO /home/mr-right/.local/bin/bench drop-site augment.local --mariadb-root-password rightal.com
+2025-09-07 20:48:08,071 INFO /home/mr-right/.local/bin/bench drop-site augment.local --force
+2025-09-07 20:48:23,115 INFO /home/mr-right/.local/bin/bench new-site augment.local --admin-password admin --mariadb-root-password rightal.com
+2025-09-07 20:48:51,777 INFO /home/mr-right/.local/bin/bench get-app --branch version-15 erpnext
+2025-09-07 20:48:52,764 LOG Getting erpnext
+2025-09-07 20:48:52,764 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2025-09-07 20:49:15,777 LOG Installing erpnext
+2025-09-07 20:49:15,777 DEBUG cd /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench && /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench/env/bin/python -m pip install --quiet --upgrade -e /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench/apps/erpnext 
+2025-09-07 20:49:23,803 DEBUG cd /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench/apps/erpnext && yarn install --check-files
+2025-09-07 20:49:25,888 DEBUG bench build --app erpnext
+2025-09-07 20:49:25,984 INFO /home/mr-right/.local/bin/bench build --app erpnext
+2025-09-07 20:49:33,157 INFO /home/mr-right/.local/bin/bench --site augment.local install-app erpnext
+2025-09-07 20:50:22,722 INFO /home/mr-right/.local/bin/bench get-app --branch version-15 hrms
+2025-09-07 20:50:23,581 LOG Getting hrms
+2025-09-07 20:50:23,581 DEBUG cd ./apps && git clone https://github.com/frappe/hrms.git --branch version-15 --depth 1 --origin upstream
+2025-09-07 20:50:54,349 LOG Installing hrms
+2025-09-07 20:50:54,349 DEBUG cd /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench && /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench/env/bin/python -m pip install --quiet --upgrade -e /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench/apps/hrms 
+2025-09-07 20:50:56,004 DEBUG cd /home/mr-right/Desktop/projects/backlink/augment_erp/augment-bench/apps/hrms && yarn install --check-files
+2025-09-07 20:57:45,864 DEBUG bench build --app hrms
+2025-09-07 20:57:45,965 INFO /home/mr-right/.local/bin/bench build --app hrms
+2025-09-07 20:58:13,389 INFO /home/mr-right/.local/bin/bench --site augment.local install-app hrms
+2025-09-07 20:58:54,114 INFO /home/mr-right/.local/bin/bench --site augment.local install-app hrms
+2025-09-07 21:00:46,464 INFO /home/mr-right/.local/bin/bench build
+2025-09-07 21:02:49,438 INFO /home/mr-right/.local/bin/bench start
+2025-09-07 21:02:49,457 WARNING /home/mr-right/.local/bin/bench start executed with exit code 1
+2025-09-07 21:04:52,539 INFO /home/mr-right/.local/bin/bench use augment.local
+2025-09-07 21:07:49,094 INFO /home/mr-right/.local/bin/bench start
+2025-09-07 21:07:49,099 WARNING /home/mr-right/.local/bin/bench start executed with exit code 1
+2025-09-07 21:08:59,578 INFO /home/mr-right/.local/bin/bench status
+2025-09-07 21:09:10,382 INFO /home/mr-right/.local/bin/bench --help
+2025-09-07 21:09:29,163 INFO /home/mr-right/.local/bin/bench setup redis
+2025-09-07 21:09:45,719 INFO /home/mr-right/.local/bin/bench serve --port 8000 --host 0.0.0.0
+2025-09-07 21:09:54,782 INFO /home/mr-right/.local/bin/bench worker --queue default
+2025-09-07 21:10:10,967 INFO /home/mr-right/.local/bin/bench --site augment.local console
+2025-09-07 21:10:25,990 INFO /home/mr-right/.local/bin/bench --site augment.local serve --port 8000
+2025-09-07 21:24:57,335 INFO /home/mr-right/.local/bin/bench build
+2025-09-07 21:26:19,186 INFO /home/mr-right/.local/bin/bench worker --queue default
+2025-09-07 21:27:21,154 INFO /home/mr-right/.local/bin/bench --site augment.local serve --port 8000 --host 0.0.0.0
+2025-09-07 21:27:25,886 INFO /home/mr-right/.local/bin/bench --site augment.local serve --help
+2025-09-07 21:27:26,854 INFO /home/mr-right/.local/bin/bench --site augment.local serve --port 8000
+2025-09-07 21:28:37,460 INFO /home/mr-right/.local/bin/bench clear-cache
+2025-09-07 21:28:43,596 INFO /home/mr-right/.local/bin/bench clear-website-cache
+2025-09-07 21:29:16,423 INFO /home/mr-right/.local/bin/bench build --app frappe
+2025-09-07 21:30:12,688 INFO /home/mr-right/.local/bin/bench worker --queue default
+2025-09-07 21:30:57,728 INFO /home/mr-right/.local/bin/bench --site augment.local serve --port 8000
+2025-09-08 18:00:01,260 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
+2025-09-09 12:00:01,297 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
+2025-09-10 00:00:01,257 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
+2025-09-11 12:00:02,778 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
+2025-09-11 18:00:01,905 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
+2025-09-12 12:00:59,771 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
+2025-09-12 18:00:02,094 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
+2025-09-13 12:00:01,645 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
+2025-09-14 12:00:01,202 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
+2025-09-15 18:00:01,884 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
+2025-09-17 06:00:01,251 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
+2025-09-17 12:00:02,087 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
+2025-09-18 18:00:02,047 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
+2025-09-19 12:00:01,482 INFO /home/mr-right/.local/bin/bench --verbose --site all backup
